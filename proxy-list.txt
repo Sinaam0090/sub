@@ -1,1 +1,2 @@
-104.154.113.135,GOOGLE-US
+proxyip.us.hw.090227.xyz,US
+proxyip.digitalocean.hw.090227.xyz,US
